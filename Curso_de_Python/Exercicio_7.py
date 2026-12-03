@@ -1,0 +1,8 @@
+m = int(input('Quandos metros: '))
+print('Analisando metros')
+print('Valor Km: {}'.format(m / 1000))
+print('Valor Hm: {}'.format(m / 100))
+print('Valor Dam: {}'.format(m / 10))
+print('Valor dm: {}'.format(m * 10))
+print('Valor cm: {}'.format(m * 100))
+print('Valor mm: {}'.format(m * 1000))

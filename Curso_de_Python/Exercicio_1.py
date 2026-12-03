@@ -1,0 +1,6 @@
+Nome = input("Qual o seu nome?")
+Idede = input("Qual a sua idade?")
+Peso = input("Qual o seu peso?")
+print("Seu nome é", Nome)
+print("Sua idade é", Idede)
+print("Sue peso é", Peso)
