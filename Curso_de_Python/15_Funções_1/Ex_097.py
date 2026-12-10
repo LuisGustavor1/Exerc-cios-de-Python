@@ -1,0 +1,29 @@
+from time import sleep
+def contador(i, f, p):
+    if p == 0:
+        p = 1
+    if p < 0:
+        p *= -1
+    print(f'\nContagem de {i} até {f} de {p} me {p}')
+
+    if i < f:
+        cont = i
+        while cont <= f:
+            print(f'{cont} ', end=' ')
+            cont += p
+            sleep(0.5)
+    else:
+        cont = i
+        while cont >= f:
+            print(f'{cont} ', end=' ')
+            cont -= p
+            sleep(0.5)
+
+
+contador(1, 10, 1)
+contador(10, 0, 2)
+print('\nAgora é sua vez de personalizar a contagem!')
+inicio = int(input('Inicio: '))
+fim = int(input('Fim: '))
+passo = int(input('Passo: '))
+contador(inicio, fim, passo)
