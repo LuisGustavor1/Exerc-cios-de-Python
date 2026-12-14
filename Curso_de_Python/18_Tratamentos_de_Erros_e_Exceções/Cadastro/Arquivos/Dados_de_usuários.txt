@@ -1,0 +1,8 @@
+Luis,23
+Maria,72
+Gustavo,34
+Lucas,18
+Mario,85
+Marcos,28
+Ana,31
+Sakura,38

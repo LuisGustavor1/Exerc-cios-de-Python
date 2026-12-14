@@ -3,6 +3,9 @@
   <component name="NewModuleRootManager">
     <content url="file://$MODULE_DIR$">
       <sourceFolder url="file://$MODULE_DIR$/17_Modulos" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/18_Tratamentos_de_Erros_e_Exceções" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/18_Tratamentos_de_Erros_e_Exceções/Cadastro" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/18_Tratamentos_de_Erros_e_Exceções/Ex_110" isTestSource="false" />
       <excludeFolder url="file://$MODULE_DIR$/.venv" />
       <excludeFolder url="file://$MODULE_DIR$/.venv1" />
       <excludeFolder url="file://$MODULE_DIR$/.venv2" />
